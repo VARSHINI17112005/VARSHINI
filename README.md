@@ -1,6 +1,6 @@
 # VARSHINI
 
-# Hi there, I'm Varshini! 
+# Hi there, I'm Varshini! 👋
 
 3rd Year Mechatronics Engineering Student
 Sri Krishna College of Engineering and Technology (SKCET)
@@ -15,7 +15,7 @@ About Me
 -  Interested in combining Mechanical, Electronics, and Programming technologies.
 -  Always eager to learn new skills and gain industrial experience.
 
- Projects & Research
+💡 Projects & Research
 
  HydroShift Max
 
@@ -26,7 +26,7 @@ About Me
 - Designed with a compact, wall-mounted architecture.
 - Research paper presentation at the **6th International Conference on Innovations in IoT, Robotics and Automation**, organized by the Department of CSE & Allied Branches, MIT Moradabad.
 
- Internship Experience
+🏭 Internship Experience
 
  1. Titan Watches – Hosur
 
@@ -43,7 +43,7 @@ About Me
 - Gained practical exposure to industrial machinery and manufacturing operations.
 - Learned about industrial processes and engineering practices.
 
- Areas of Interest
+🛠️  Areas of Interest
 
 - Mechatronics Systems
 - Robotics and Automation
@@ -53,7 +53,7 @@ About Me
 - IoT and Smart Technologies
 - Sustainable Engineering Solutions
 
- Technical Skills
+💻 Technical Skills
 
 - Programming: Python, C++ (Learning & Practicing)
 - Technologies: Robotics, Automation, IoT
